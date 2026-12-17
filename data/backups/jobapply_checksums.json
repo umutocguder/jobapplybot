@@ -1,5 +1,53 @@
 [
   {
+    "timestamp": "2026-10-29T01:00:33.182401",
+    "applications_count": 1,
+    "sha256": "c8121912d1845dda20dd93ff2c94e54cc89a7367d45d8bc90450dee11ae7e503",
+    "file_size": 435,
+    "backup_file": "jobapply_backup_2026-10-29T01-00-33-182401.json",
+    "latest_backup_file": "jobapply_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-29T01:00:33.181672",
+    "applications_count": 1,
+    "sha256": "bda548f6a9dedcbca8859457bb49834cb47e8cd9f463387d7b96f66a741c6261",
+    "file_size": 404,
+    "backup_file": "jobapply_backup_2026-10-29T01-00-33-181672.json",
+    "latest_backup_file": "jobapply_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-29T01:00:33.180578",
+    "applications_count": 1,
+    "sha256": "6dbcb5e7fc87002e5fb0108e730d8f4e0ad18d66123e029f9f09f95b43deff2d",
+    "file_size": 397,
+    "backup_file": "jobapply_backup_2026-10-29T01-00-33-180578.json",
+    "latest_backup_file": "jobapply_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-29T01:00:33.179316",
+    "applications_count": 1,
+    "sha256": "3aabc4ae992df1e867206405e43d8dd9a715c53b5cd0962c2f23045a565fcc17",
+    "file_size": 400,
+    "backup_file": "jobapply_backup_2026-10-29T01-00-33-179316.json",
+    "latest_backup_file": "jobapply_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-29T01:00:33.178071",
+    "applications_count": 1,
+    "sha256": "421a2c19e795be5c0685c4199c3f1eaf5a4d97942ee28cdc8a98d9d0965fae6d",
+    "file_size": 404,
+    "backup_file": "jobapply_backup_2026-10-29T01-00-33-178071.json",
+    "latest_backup_file": "jobapply_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-29T01:00:32.282200",
+    "applications_count": 1,
+    "sha256": "ff55bfb83b12b56aeaf881ef62d40f702b73710e489976b43ed7b8917358c1b6",
+    "file_size": 420,
+    "backup_file": "jobapply_backup_2026-10-29T01-00-32-282200.json",
+    "latest_backup_file": "jobapply_latest_backup.json"
+  },
+  {
     "timestamp": "2026-10-29T00:25:01.159561",
     "applications_count": 1,
     "sha256": "79b9e8a430a9cbf70a3dd24adf3012b7150915cf09c982f21c28bdc613af4dfb",
@@ -189,54 +237,6 @@
     "sha256": "702dfbdf122ec6039c122bb8a38c528cfc675a0bc05d48956f4eda50336b0b9a",
     "file_size": 420,
     "backup_file": "jobapply_backup_2026-10-21T15-25-46-381213.json",
-    "latest_backup_file": "jobapply_latest_backup.json"
-  },
-  {
-    "timestamp": "2026-10-19T05:06:16.458040",
-    "applications_count": 1,
-    "sha256": "f3f602ef46b59d97272d35c6ce7cbfb2c0165c34d4cc30e68defec51967d80b0",
-    "file_size": 435,
-    "backup_file": "jobapply_backup_2026-10-19T05-06-16-458040.json",
-    "latest_backup_file": "jobapply_latest_backup.json"
-  },
-  {
-    "timestamp": "2026-10-19T05:06:16.457496",
-    "applications_count": 1,
-    "sha256": "a6e8756fa8d3e4130dc5ddfcac59091b2b58f23e604946fc510ab7283d3ec90a",
-    "file_size": 404,
-    "backup_file": "jobapply_backup_2026-10-19T05-06-16-457496.json",
-    "latest_backup_file": "jobapply_latest_backup.json"
-  },
-  {
-    "timestamp": "2026-10-19T05:06:16.456298",
-    "applications_count": 1,
-    "sha256": "1a9ad088ccce379fb32c7c7bc0581c70de722a5e73e9395fa51663154725bfab",
-    "file_size": 397,
-    "backup_file": "jobapply_backup_2026-10-19T05-06-16-456298.json",
-    "latest_backup_file": "jobapply_latest_backup.json"
-  },
-  {
-    "timestamp": "2026-10-19T05:06:16.455365",
-    "applications_count": 1,
-    "sha256": "012af1410eabedbd039d13404b2fcadb8db10ef0cf5e2e1f8f2f27cb2f915006",
-    "file_size": 400,
-    "backup_file": "jobapply_backup_2026-10-19T05-06-16-455365.json",
-    "latest_backup_file": "jobapply_latest_backup.json"
-  },
-  {
-    "timestamp": "2026-10-19T05:06:16.454504",
-    "applications_count": 1,
-    "sha256": "6cf1b122dc785c7c093469e1bc0e7482a83af103a1ad3669abbbd9430b77150b",
-    "file_size": 404,
-    "backup_file": "jobapply_backup_2026-10-19T05-06-16-454504.json",
-    "latest_backup_file": "jobapply_latest_backup.json"
-  },
-  {
-    "timestamp": "2026-10-19T05:06:15.440509",
-    "applications_count": 1,
-    "sha256": "0434fd8d93da9b85b2cc1d007bf882f8088f12d8a62acf267fe35f4a30e0b50a",
-    "file_size": 420,
-    "backup_file": "jobapply_backup_2026-10-19T05-06-15-440509.json",
     "latest_backup_file": "jobapply_latest_backup.json"
   }
 ]
